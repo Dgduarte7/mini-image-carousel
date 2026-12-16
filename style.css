@@ -1,3 +1,8 @@
+/*
+ * Image Carousel — estilos
+ * Carrossel de imagens com troca automática a cada 2 segundos e botões de anterior/próximo.
+ */
+
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
 * {
@@ -13,12 +18,14 @@ body {
   margin: 0;
 }
 
+/* Todas as imagens com o mesmo tamanho, recortadas sem distorcer */
 img {
   width: 500px;
   height: 500px;
   object-fit: cover;
 }
 
+/* "Janela" do carrossel: esconde o que está fora dela */
 .carousel {
   box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
   height: 530px;
@@ -26,6 +33,7 @@ img {
   overflow: hidden;
 }
 
+/* Faixa com as imagens lado a lado; o JS move ela com translateX */
 .image-container {
   display: flex;
   transform: translateX(0);
@@ -37,6 +45,7 @@ img {
   justify-content: space-between;
 }
 
+/* Botões Prev / Next */
 .btn {
   background-color: rebeccapurple;
   color: #fff;
